@@ -1,4 +1,4 @@
-#!/bin/sh
+``````````````````#!/bin/sh
 mkdir /data/
 mkdir /data/www
 cat > /data/www/phpinfo.php <<EOF
