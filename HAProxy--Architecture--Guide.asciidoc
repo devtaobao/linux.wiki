@@ -1,3 +1,6 @@
+----
+
+
                            -------------------
                                  HAProxy
                            Architecture  Guide
@@ -1458,3 +1461,4 @@ Example :
        server railsC 192.168.1.13:80 minconn 4 maxconn 12 check
        contimeout 60000
 
+----
