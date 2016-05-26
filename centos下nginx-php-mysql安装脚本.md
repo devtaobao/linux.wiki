@@ -1,4 +1,4 @@
-----
+> > 
 #!/bin/sh
 mkdir /data/
 mkdir /data/www
@@ -93,4 +93,3 @@ chown -R mysql:mysql /usr/local/mysql
 
 
 service mysqld start && /usr/local/mysql/bin/mysqladmin -uroot password '123456' && /usr/local/mysql/bin/mysql -uroot -p123456 -e "CREATE USER 'www'@'localhost' IDENTIFIED BY '123456';GRANT ALL  ON *.* TO 'www'@'localhost';flush privileges;"
-----
